@@ -1,4 +1,4 @@
-# 示例：VS Code DSL 语法高亮 + 一键生成（add-coder-caijuehub-dsl）
+# 示例：VS Code DSL 语法高亮 + 一键生成（add-caijuehub-dsl）
 
 把「DSL 编写体验」与「caijuehub 生成」串成闭环：编辑器里高亮，命令里生成。
 

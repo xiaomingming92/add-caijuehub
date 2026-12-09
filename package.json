@@ -13,7 +13,8 @@
     "GUIDE.md",
     "DEVELOPMENT.md",
     "AGENTS.md",
-    "docs"
+    "docs",
+    "LICENSE"
   ],
   "type": "module",
   "description": "语言中立的 caijuehub 转译 v3 工具：数据真源 → 中间数据树 → 语言方言 → 带手写区的产物",

@@ -1,10 +1,10 @@
 {
-  "name": "add-coder-caijuehub-dsl",
-  "displayName": "add-coder Caijuehub DSL",
-  "description": "add-coder Caijuehub DSL 语法高亮 + 一键生成（示例扩展）",
+  "name": "add-caijuehub-dsl",
+  "displayName": "add Caijuehub DSL",
+  "description": "add Caijuehub DSL 语法高亮 + 一键生成（示例扩展）",
   "version": "0.0.1",
   "license": "AGPL-3.0-only",
-  "publisher": "add-coder",
+  "publisher": "add",
   "engines": {
     "vscode": "^1.70.0"
   },
