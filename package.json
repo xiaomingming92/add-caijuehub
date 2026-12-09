@@ -1,0 +1,38 @@
+{
+  "name": "@add/caijuehub",
+  "version": "0.1.0",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomingming92/add-caijuehub.git"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "GUIDE.md",
+    "DEVELOPMENT.md",
+    "AGENTS.md",
+    "docs"
+  ],
+  "type": "module",
+  "description": "语言中立的 caijuehub 转译 v3 工具：数据真源 → 中间数据树 → 语言方言 → 带手写区的产物",
+  "bin": {
+    "add-caijuehub": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test test/ && node scripts/check-terminology.mjs",
+    "check:terminology": "node scripts/check-terminology.mjs",
+    "demo": "node scripts/demo.mjs"
+  },
+  "dependencies": {
+    "peggy": "5.1.1",
+    "smol-toml": "^1.9.1",
+    "zod": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "volta": {
+    "node": "26.14.0"
+  }
+}

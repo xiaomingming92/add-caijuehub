@@ -1,0 +1,41 @@
+{
+  "name": "add-coder-caijuehub-dsl",
+  "displayName": "add-coder Caijuehub DSL",
+  "description": "add-coder Caijuehub DSL 语法高亮 + 一键生成（示例扩展）",
+  "version": "0.0.1",
+  "publisher": "add-coder",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": ["Programming Languages"],
+  "keywords": ["add-coder", "caijuehub", "dsl", "syntax-highlight", "codegen"],
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "activationEvents": ["onLanguage:caijuehub-dsl", "onCommand:caijuehub.generate"],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "caijuehub-dsl",
+        "aliases": ["Caijuehub DSL", "caijuehub-dsl"],
+        "extensions": [".rules", ".caijuehub"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "caijuehub-dsl",
+        "scopeName": "source.caijuehub-dsl",
+        "path": "./syntaxes/caijuehub-dsl.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "caijuehub.generate",
+        "title": "Caijuehub: Generate（生成产物）"
+      }
+    ]
+  }
+}

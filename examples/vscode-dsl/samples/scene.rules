@@ -1,0 +1,7 @@
+# 示例场景 DSL：打开本文件即可看到高亮；悬停 res:// 看说明；Ctrl/Cmd+Click 跳转资源
+name = Level1
+size = "1280x720"
+bg = res://assets/bg/forest.png
+hero = res://assets/sprites/hero.png
+opacity = 0.8
+fade = 0:0.0, 500:1.0, 1000:0.0

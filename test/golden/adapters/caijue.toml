@@ -1,0 +1,9 @@
+[[caijue]]
+id = "golden-policy"
+type = "strategy"
+description = "golden 示例"
+governance = [{ doc = "d", section = "s", key_point = "k" }]
+rules = "rules.toml"
+line_type = "custom"
+target = "dart"
+implementation = "out/golden.dart"

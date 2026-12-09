@@ -1,0 +1,26 @@
+# 案例：同一份场景 DSL（含资源引用 + 时间线）→ 多方言（Dart / Unity C#）
+[[caijue]]
+id = "scene-dart"
+type = "strategy"
+description = "场景 DSL → Dart 常量"
+governance = [{ doc = "docs/roadmap.md", section = "R1", key_point = "案例：DSL 直译多方言" }]
+rules = "scene.rules"
+source = "dsl"
+grammar = "scene-dsl.pegjs"
+line_type = "data"
+target = "dart"
+export_name = "sceneData"
+implementation = "out/scene.dart"
+
+[[caijue]]
+id = "scene-csharp"
+type = "strategy"
+description = "场景 DSL → Unity C# 静态类"
+governance = [{ doc = "docs/roadmap.md", section = "R1", key_point = "案例：DSL 直译多方言" }]
+rules = "scene.rules"
+source = "dsl"
+grammar = "scene-dsl.pegjs"
+line_type = "data"
+target = "csharp"
+export_name = "sceneData"
+implementation = "out/SceneData.cs"

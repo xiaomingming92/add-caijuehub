@@ -1,0 +1,11 @@
+node_modules/
+*.log
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+
+# 产物
+*.vsix
+.DS_Store

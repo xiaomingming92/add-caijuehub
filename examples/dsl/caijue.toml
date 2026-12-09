@@ -1,0 +1,13 @@
+# DSL 直译示例：source="dsl" + grammar=语法文件，核心内置 peggy 编译
+[[caijue]]
+id = "app-policy-dsl"
+type = "strategy"
+description = "用自定义 DSL 描述首页策略"
+governance = [{ doc = "docs/adapter-contract.md", section = "DSL", key_point = "source=dsl 示例" }]
+rules = "app-policy.rules"
+source = "dsl"
+grammar = "app-policy.pegjs"
+line_type = "data"
+target = "dart"
+export_name = "appPolicyFromDsl"
+implementation = "out/app_policy_dsl.dart"

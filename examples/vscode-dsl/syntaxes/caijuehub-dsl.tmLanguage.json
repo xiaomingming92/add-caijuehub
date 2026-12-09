@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Caijuehub DSL",
+  "scopeName": "source.caijuehub-dsl",
+  "patterns": [
+    { "include": "#comment" },
+    { "include": "#key" },
+    { "include": "#reference" },
+    { "include": "#string" },
+    { "include": "#timeline" },
+    { "include": "#boolean" },
+    { "include": "#number" }
+  ],
+  "repository": {
+    "comment": {
+      "patterns": [
+        {
+          "match": "^\\s*#.*$",
+          "name": "comment.line.number-sign.caijuehub-dsl"
+        }
+      ]
+    },
+    "key": {
+      "patterns": [
+        {
+          "match": "^\\s*([A-Za-z_][A-Za-z0-9_]*)\\s*(=)",
+          "captures": {
+            "1": { "name": "entity.name.tag.key.caijuehub-dsl" },
+            "2": { "name": "keyword.operator.assignment.caijuehub-dsl" }
+          }
+        }
+      ]
+    },
+    "reference": {
+      "patterns": [
+        {
+          "match": "res://[^\\s,\\r\\n\"']+",
+          "name": "markup.underline.link.reference.caijuehub-dsl"
+        }
+      ]
+    },
+    "string": {
+      "patterns": [
+        {
+          "match": "\"[^\"]*\"",
+          "name": "string.quoted.double.caijuehub-dsl"
+        }
+      ]
+    },
+    "timeline": {
+      "patterns": [
+        {
+          "match": "\\b\\d+(?:\\.\\d+)?\\s*:\\s*\\d+(?:\\.\\d+)?\\b",
+          "name": "constant.numeric.timeline.caijuehub-dsl"
+        }
+      ]
+    },
+    "boolean": {
+      "patterns": [
+        {
+          "match": "\\b(true|false)\\b",
+          "name": "constant.language.boolean.caijuehub-dsl"
+        }
+      ]
+    },
+    "number": {
+      "patterns": [
+        {
+          "match": "\\b\\d+(?:\\.\\d+)?\\b",
+          "name": "constant.numeric.caijuehub-dsl"
+        }
+      ]
+    }
+  }
+}

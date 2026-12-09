@@ -1,0 +1,6 @@
+[policy]
+version = "v1"
+
+[golden]
+enabled = true
+intervalSeconds = 5

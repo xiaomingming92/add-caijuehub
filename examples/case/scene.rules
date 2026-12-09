@@ -1,0 +1,6 @@
+name = Level1
+size = "1280x720"
+bg = res://bg/forest.png
+hero = res://sprites/hero.png
+opacity = 0.8
+fade = 0:0.0, 500:1.0, 1000:0.0
