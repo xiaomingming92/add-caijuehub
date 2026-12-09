@@ -1,13 +1,13 @@
 # GUIDE（消费方接入指南）
 
-> 面向：在业务项目里用 `@add/caijuehub` 生成运行时策略的开发者。
+> 面向：在业务项目里用 `@add-coder/caijuehub` 生成运行时策略的开发者。
 
 ## 1. 安装 / 链接
 
-- 已发布：`pnpm add -D @add/caijuehub`
+- 已发布：`pnpm add -D @add-coder/caijuehub`
 - 本地私包（推荐开发期）：`package.json`
   ```json
-  "devDependencies": { "@add/caijuehub": "link:../add-caijuehub" }
+  "devDependencies": { "@add-coder/caijuehub": "link:../add-caijuehub" }
   ```
   `link:` 不会安装被链包的依赖，需其依赖已就绪。
 
@@ -65,7 +65,7 @@ fields = [
 
 ```ts
 // src/caijuehub/adapters.ts
-import { defineAdapters } from "@add/caijuehub";
+import { defineAdapters } from "@add-coder/caijuehub";
 
 export const generators = defineAdapters({
   "app-xxx": (rules) => `const xxx = /* 目标语言源码 */;`,

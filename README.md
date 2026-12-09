@@ -1,4 +1,4 @@
-# @add/caijuehub
+# @add-coder/caijuehub
 
 语言中立的 caijuehub 转译 v3 工具：**数据真源（TOML）→ 中间数据树 → 语言方言 → 带「机器转译区 + 手写区」的产物**。
 

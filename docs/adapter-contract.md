@@ -8,7 +8,7 @@
 
 ```ts
 // src/caijuehub/adapters.ts
-import { defineAdapters } from "@add/caijuehub";
+import { defineAdapters } from "@add-coder/caijuehub";
 
 export const generators = defineAdapters({
   // key = caijue.toml 条目的 id

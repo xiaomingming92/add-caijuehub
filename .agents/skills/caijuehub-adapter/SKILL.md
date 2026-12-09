@@ -13,7 +13,7 @@ description: 为 custom 产线编写消费方业务生成器适配器（generato
 
 1. 在消费项目建 `src/caijuehub/adapters.ts`：
    ```ts
-   import { defineAdapters } from "@add/caijuehub";
+   import { defineAdapters } from "@add-coder/caijuehub";
    export const generators = defineAdapters({
      "<条目id>": (rules) => `/* 目标语言源码 */`,
    });
