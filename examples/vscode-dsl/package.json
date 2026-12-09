@@ -4,7 +4,7 @@
   "description": "add Caijuehub DSL 语法高亮 + 一键生成（示例扩展）",
   "version": "0.0.1",
   "license": "AGPL-3.0-only",
-  "publisher": "add",
+  "publisher": "add-coder",
   "engines": {
     "vscode": "^1.70.0"
   },
